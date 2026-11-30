@@ -1427,6 +1427,7 @@
 		(property "Sim.Device" "D"
 			(at 0 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "adb56aa0-1bbc-41b6-bc1f-1b41b47c3e43")
 			(effects
 				(font
@@ -1438,6 +1439,7 @@
 		(property "Sim.Pins" "1=K 2=A"
 			(at 0 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a6eb730f-2d61-4316-aee2-015554f1b529")
 			(effects
 				(font
@@ -5404,6 +5406,7 @@
 		(property "Sim.Device" "D"
 			(at 0 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5cd1b21a-14b7-46d2-b8b5-f3a2b3d0e2cd")
 			(effects
 				(font
@@ -5415,6 +5418,7 @@
 		(property "Sim.Pins" "1=K 2=A"
 			(at 0 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "33b5aab9-7117-4579-b135-987aef0d1620")
 			(effects
 				(font
