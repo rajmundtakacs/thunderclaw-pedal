@@ -7,6 +7,8 @@ A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíth
 - A [KiCad-munkapéldány](kicad/Thunderclaw.kicad_pro) tartalmazza az aktuális kapcsolási rajzot és NYÁK-tervet.
 - A [`source/`](source/) mappában van a kapott `Thunderclaw_2026_11_30` csomag eredeti példánya.
 
+A kapott könyvtártáblák egy külső `3PDT` könyvtárra hivatkoznak, amelynek fájljai hiányoznak a csomagból. A lábkapcsoló vezetékkel csatlakozik a panelhez.
+
 A panel 3D-nézetéhez nyisd meg a [NYÁK-tervet](kicad/Thunderclaw.kicad_pcb), majd válaszd a **View → 3D Viewer** menüpontot. Az alkatrészekhez a KiCad az elérhető 3D-modelleket tölti be.
 
 ## Állapot
@@ -32,7 +34,30 @@ A tengelyek helye a NYÁK bal felső sarkától mérve, a potméterek felől né
 | Volume | 4,5 mm | 55,5 mm |
 | Distortion | 44,5 mm | 55,5 mm |
 
-A dobozbeli paneletolást a lábkapcsoló, a jackek és a tápcsatlakozó helyéhez kell véglegesíteni. A KiCad tíz átmenő furatos pontot jelez az alsó két poti helyigényén belül. A tényleges összeszereléshez ellenőrizni kell a potitestek és a kiálló lábak közötti magasságot.
+Az [A4-es, 1:1-es furatsablon](output/pdf/thunderclaw-1590n1-furatsablon.pdf) a NYÁK-ot szélességben középre, a doboz felső szélétől 31 mm-re teszi. A kezelőfelületre kerül a négy poti, a 3PDT és a LED középjele. A két jack és a tápaljzat a felső rövid falra kerül. A sablont 100%-os méretben kell nyomtatni és az 50 mm-es jellel ellenőrizni.
+
+| Dobozra szerelt alkatrész | Típus | Furat vagy kivágás |
+| --- | --- | --- |
+| Lábkapcsoló | Alpha `SF17020F-0302-21R-L`, forrasztófüles 3PDT | Ø12,2 mm tervezett furat M12 menethez |
+| 9 V DC | Kobiconn `163-4302A-E`, 2,1 mm-es csatlakozóhoz | 13,0 mm magas, 12,0 mm széles a két lapolásnál |
+| Bemeneti jack | Switchcraft `112BX` (Mouser `502-112BX`), TRS | Ø9,525 mm (3/8″) |
+| Kimeneti jack | Switchcraft `111X` (Mouser `502-111X`), TS | Ø9,525 mm (3/8″) |
+| LED | VCC `4304H1`, piros, diffúz, 5 mm-es | Középjel, az átmérő a rögzítéstől függ |
+
+A kivágások a gyártói méretekből, a furatközéppontok a próbadarab elrendezéséből származnak. Fúrás előtt ellenőrizni kell a csatlakozók forrasztófüleinek és a lábkapcsolónak a helyét a dobozban. A KiCad tíz átmenő furatos pontot jelez az alsó két poti helyigényén belül. Ezeknél a potitest és a kiálló lábak közötti magasságot is ellenőrizni kell. [Alpha lábkapcsoló](https://www.taiwanalpha.com/downloads?id=243&target=products), [Kobiconn méretrajz](https://www.mouser.com/datasheet/2/253/Marushin_Electric_KC_301339-3225618.pdf), [Switchcraft 112BX](https://www.switchcraft.com/double-open-circuit-solder-lug-termination/112bx/), [Switchcraft 111X](https://www.switchcraft.com/open-circuit-solder-lug-termination/111x/), [VCC LED](https://vcc.co/wp-content/uploads/products/4304H1/datasheet/4304H-Datasheet-Rev3.pdf)
+
+## Alkatrészlista
+
+Az Aion FX Taranis BOM-ja érték- és alkatrészreferencia. Balázs a jelút ellenállásait és a legtöbb kis kondenzátort 1206 SMD-re tervezte át. A rendelési cikkszámokat a KiCad footprintjei alapján kell kiválasztani. [Aion FX Taranis projekt](https://aionfx.com/project/taranis-dynamic-distortion/)
+
+| Alkatrészek | Aion FX Taranis BOM | Thunderclaw KiCad |
+| --- | --- | --- |
+| Jelút ellenállásai és a legtöbb kis kondenzátor | Lábas ellenállások, fólia- és kerámiakondenzátorok | 1206 SMD |
+| C7 | 1 µF fólia | 1 µF radiális elkó, Ø4 mm, 2 mm lábosztás |
+| C9 | 1 µF fólia | 10 µF radiális elkó, Ø4 mm, 2 mm lábosztás |
+| C10, C11 | Ø5 mm-es elkók | Ø6,3 mm-es footprint, 2,5 mm lábosztás |
+| D1, D2, D3, Z1 | DO-41 | DO-34 footprint, 7,62 mm lábosztás. A furatot és a tokozást rendelés előtt egyeztetni kell. |
+| LED-előtét | 10 kΩ (`LEDR`) | 4,7 kΩ (`RLED1`) |
 
 ## Kábelezés és próba
 
@@ -46,4 +71,4 @@ A dobozbeli paneletolást a lábkapcsoló, a jackek és a tápcsatlakozó helyé
 
 Effekt állásban a 3PDT lábkapcsoló a jackeket a `J4` és `J5` pontokra kapcsolja, és a LED katódját a `J3`-ra köti. Bypass állásban közvetlenül összeköti a jackek jelérintkezőit, és bontja a LED földágát.
 
-Az első bekapcsoláskor a közös GND-hez képest ellenőrizd a `TP1`-en a pozitív, a `TP2`-n a negatív tápfeszültséget. A próbadarabhoz még véglegesíteni kell az alkatrészlistát, valamint a lábkapcsoló és a csatlakozók típusát és dobozbeli helyét. A kapott könyvtártáblák egy külső `3PDT` könyvtárra hivatkoznak, amelynek fájljai hiányoznak a csomagból.
+A próbadarab külső 9 V DC tápról működik. A bemeneti 112BX Tip érintkezője viszi a jelet, a Sleeve a közös GND-re megy, a Ring szabadon marad. Az első bekapcsoláskor a közös GND-hez képest ellenőrizd a `TP1`-en a pozitív, a `TP2`-n a negatív tápfeszültséget.
