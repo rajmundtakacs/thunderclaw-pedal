@@ -6,7 +6,7 @@ NYÁK,R4 R7 R9 R10,4,db,"4,7 kΩ","1206 SMD, ±1%, 0,25 W",Yageo,RC1206FR-074K7L
 NYÁK,R5 R6 R12 R13,4,db,51 kΩ,"1206 SMD, ±1%, 0,25 W",Yageo,RC1206FR-0751KL,,,https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-0751KL
 NYÁK,R15,1,db,100 kΩ,"1206 SMD, ±1%, 0,25 W",Yageo,RC1206FR-07100KL,,,https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-07100KL
 NYÁK,RPD1,1,db,"2,2 MΩ","1206 SMD, ±1%, 0,25 W",Yageo,RC1206FR-072M2L,,,https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072M2L
-NYÁK,RLED1,1,db,"4,7 kΩ","DIN0207 axiális, 7,62 mm, ±1%",Yageo,MFR-25FBF52-4K7,Mouser 603-MFR-25FBF52-4K7,LED előtét,
+NYÁK,RLED1,1,db,"4,7 kΩ","1206 SMD, ±1%, 0,25 W",Yageo,RC1206FR-074K7L,,LED előtét,https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-074K7L
 NYÁK,C1 C4 C13 C14 C15 C16 C17,7,db,100 nF,"1206 MLCC, 50 V, X7R ±10%",KEMET,C1206C104K5RACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C104K5RACTU
 NYÁK,C2 C7,2,db,1 µF,"1206 MLCC, 50 V, X7R ±10%",KEMET,C1206C105K5RACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C105K5RACTU
 NYÁK,C3,1,db,47 pF,"1206 MLCC, 50 V, C0G ±5%",KEMET,C1206C470J5GACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C470J5GACTU
