@@ -28,9 +28,9 @@ A panel mind a négy potmétere **Alpha RV16AF-41-15R1-B50K**, 50 kΩ lineáris,
 
 A gyártási csomag 49 × 67 mm-es, kétrétegű, 1,6 mm vastag FR-4 panelhez készült. A névleges rézvastagság oldalanként 35 µm. A ZIP-ben a két rézréteg, a két forrasztásgátló maszk, a két feliratréteg és a körvonal van, valamint a Gerber job és a 97 galvanizált furatot tartalmazó Excellon fájl.
 
-A `D1`, `D2`, `D3` és `Z1` diódák csíkos végét a panelen a `K` betű jelöli. A négy `K` jel és a dióda-azonosítók a maszknyílásokon kívül vannak. A legutóbbi exportnál a két feliratréteg frissült. A réz, a maszk, a panel körvonala és mind a 97 furat egyezik az előző csomaggal. [KiCad Gerber export](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#plotting)
+A `D1`, `D2`, `D3` és `Z1` diódák csíkos végét a panelen a `K` betű jelöli. A négy `K` jel és a dióda-azonosítók a maszknyílásokon kívül vannak. [KiCad Gerber export](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#plotting)
 
-A NYÁK-ellenőrzésben még van három szűk összeköttetésre vonatkozó figyelmeztetés az első oldali GND rézkitöltésen. A potioldali tíz mechanikai jelzést a doboz próbaillesztésekor kell ellenőrizni.
+Az első oldali GND rézkitöltés 0,30 mm-es minimális szélességgel készült. Újratöltés után a KiCad nulla szűk rézkapcsolatot, nulla bekötetlen kapcsolatot és nulla kapcsolás–NYÁK eltérést jelzett. A gyártási csomagban az első rézréteg frissült. A potioldali tíz mechanikai jelzést a doboz próbaillesztésekor kell ellenőrizni.
 
 ## Hammond 1590N1 doboz
 
