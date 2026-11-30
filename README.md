@@ -11,7 +11,7 @@ A panel 3D-nézetéhez nyisd meg a [NYÁK-tervet](kicad/Thunderclaw.kicad_pcb), 
 
 ## Állapot
 
-A C10 és C12 beültetési rajza most illeszkedik a vezetősávokhoz. A C11 mellett korrigáltuk a kimeneti sáv távolságát. A KiCad 10.0.8 NYÁK-ellenőrzése ezek után nulla rövidzárat, nulla bekötetlen kapcsolatot és nulla eltérést jelzett a kapcsolási rajzhoz képest.
+A munkapéldány Balázs `Thunderclaw_2026_11_30_15_49` változatának NYÁK-tervére épül. Ez javította a C10 és C12 bekötését, valamint a C11 melletti távolságot, és tömörebb vezetősáv-elrendezést hozott. A KiCad 10.0.8 NYÁK-ellenőrzése nulla rövidzárat, nulla bekötetlen kapcsolatot és nulla eltérést jelzett a kapcsolási rajzhoz képest.
 
 A potméterek felől nézve felül balra a Bass, jobbra a Treble van. Alul balra a Volume (`OUTPUT1`), jobbra a Distortion került. A vezetősávokat az új kiosztáshoz igazítottuk.
 
