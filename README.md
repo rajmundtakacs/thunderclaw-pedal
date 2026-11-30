@@ -17,15 +17,19 @@ A potméterek felől nézve felül balra a Bass, jobbra a Treble van. Alul balra
 
 A panel mind a négy potmétere **Alpha RV16AF-41-15R1-B50K**, 50 kΩ lineáris, Conrad-cikkszáma `1697975`. Az [Alpha-footprint](kicad/Library.pretty/Potentiometer_Alpha_RV16AF-41.kicad_mod) 5 mm-es lábosztással és három 1,2 mm-es furattal készült. A tengely vetülete a középső lábtól 16 mm-re van. [Gyártói méretrajz](https://www.taiwanalpha.com/downloads?id=95&target=products)
 
-A tengelyek az alábbi helyre esnek a 49 × 67 mm-es panel bal felső sarkától mérve, a potméterek felől nézve.
+## Hammond 1590N1 doboz
+
+A 49 × 67 mm-es panel a Hammond 1590N1 dobozhoz készült. A gyári rajz 60,21 mm-es belső szélességet ad meg a szerelőlapnál. A tengelyoszlopok 40 mm-re vannak egymástól, így a 17 mm átmérőjű potitestek együtt 57 mm szélesek. Középre igazítva ez névleg 1,6 mm oldaltávolságot ad. [Hammond gyári méretrajz](https://www.hammfg.com/pdf/1590N1.pdf)
+
+A tengelyek helye a NYÁK bal felső sarkától mérve, a potméterek felől nézve.
 
 | Potméter | Bal széltől | Felső széltől |
 | --- | ---: | ---: |
-| Bass | 2,5 mm | 9,5 mm |
-| Treble | 47,0 mm | 9,5 mm |
-| Volume | 2,5 mm | 55,5 mm |
-| Distortion | 47,5 mm | 55,5 mm |
+| Bass | 4,5 mm | 9,5 mm |
+| Treble | 44,5 mm | 9,5 mm |
+| Volume | 4,5 mm | 55,5 mm |
+| Distortion | 44,5 mm | 55,5 mm |
 
-A potmétertestek vetülete együtt körülbelül 62 mm széles. A doboz furatkiosztását és belső szélességét még ellenőrizni kell. A KiCad tíz átmenő furatos pontot jelez az alsó két poti helyigényén belül. Az összeszerelés előtt ellenőrizni kell, mennyire állnak ki ott a lábak és a forrasztások.
+A dobozbeli paneletolást a lábkapcsoló, a jackek és a tápcsatlakozó helyéhez kell véglegesíteni. A KiCad tíz átmenő furatos pontot jelez az alsó két poti helyigényén belül. A tényleges összeszereléshez ellenőrizni kell a potitestek és a kiálló lábak közötti magasságot.
 
 Gyártás előtt ellenőrizni kell a tápáramkört és a kapcsolási rajz jelzéseit, véglegesíteni az alkatrészlistát, valamint dokumentálni a lábkapcsoló, a jackek, a LED és a tápcsatlakozó bekötését. A csomag könyvtártáblái külső `3PDT` fájlokra hivatkoznak, amelyek nem szerepelnek a csomagban.
