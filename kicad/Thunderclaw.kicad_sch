@@ -5,6 +5,121 @@
 	(uuid "f2e5fbe4-f11e-4c7a-8a82-43a00ffae997")
 	(paper "A4")
 	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Amplifier_Operational:RC4558"
 			(pin_names
 				(offset 0.127)
@@ -2226,12 +2341,6 @@
 		(uuid "11a31c0a-e109-4e38-9ce6-03754302b6d5")
 	)
 	(junction
-		(at 224.79 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2031f2ec-db70-40c5-b65f-7519cd03c2ca")
-	)
-	(junction
 		(at 160.02 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2576,16 +2685,6 @@
 			(type default)
 		)
 		(uuid "0cb4161b-956e-47a3-9756-c0606953405d")
-	)
-	(wire
-		(pts
-			(xy 224.79 77.47) (xy 226.06 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12742626-2b42-4d41-b15e-a970b3936308")
 	)
 	(wire
 		(pts
@@ -3479,13 +3578,17 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 20.32) (xy 118.11 20.32)
+			(xy 87.63 20.32) (xy 101.6 20.32)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(stroke (width 0) (type default))
+		(uuid "47a0520a-f784-4ac2-9dfc-24707dacde38")
+	)
+	(wire
+		(pts
+			(xy 101.6 20.32) (xy 118.11 20.32)
 		)
-		(uuid "b96363aa-a8da-4d49-88d2-d133dfeb73b2")
+		(stroke (width 0) (type default))
+		(uuid "1cefcb55-7fd3-4661-bed1-55e5389ea163")
 	)
 	(wire
 		(pts
@@ -7787,7 +7890,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470k"
+		(property "Value" "470R"
 			(at 66.04 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10512,6 +10615,137 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 31.75 41.91) (xy 31.75 44.45)
+		)
+		(stroke (width 0) (type default))
+		(uuid "33e3714f-47c8-4ae7-a097-299efa0b485f")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 31.75 44.45 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8326abc7-ee79-4b81-89f4-81b4edf63a18")
+		(property "Reference" "#FLG01"
+			(at 31.75 44.45 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 31.75 48.8 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "e82310d0-b288-4ad4-87e3-83fc6f61e86b"))
+		(instances
+			(project "Thunderclaw"
+				(path "/f2e5fbe4-f11e-4c7a-8a82-43a00ffae997"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 48.26 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7775ceb-b501-4f13-9522-0d25aa03309a")
+	)
+	(wire
+		(pts
+			(xy 48.26 49.53) (xy 55.88 49.53)
+		)
+		(stroke (width 0) (type default))
+		(uuid "b9477dbf-482a-44b5-8a05-921cd85073c3")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 55.88 49.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0293ef07-05c4-4a68-b4ef-f589c8c3ece1")
+		(property "Reference" "#FLG02"
+			(at 55.88 49.53 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 55.88 53.88 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "e4c8f850-2077-4b87-9394-a7924c615999"))
+		(instances
+			(project "Thunderclaw"
+				(path "/f2e5fbe4-f11e-4c7a-8a82-43a00ffae997"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 101.6 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ef76e6c-8edc-402b-86d9-880794193af7")
+	)
+	(wire
+		(pts
+			(xy 101.6 20.32) (xy 101.6 17.78)
+		)
+		(stroke (width 0) (type default))
+		(uuid "27514cf2-3b27-4540-81c9-1713adcec46f")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 17.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17a75fe5-cff4-46f3-8e15-ad15d25a1080")
+		(property "Reference" "#FLG03"
+			(at 101.6 17.78 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 13.43 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "5dcde44c-30db-4de0-8952-d0cab6b47ab1"))
+		(instances
+			(project "Thunderclaw"
+				(path "/f2e5fbe4-f11e-4c7a-8a82-43a00ffae997"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 95.25 39.37)
+		(uuid "f6a6192b-1c20-4643-bfbe-381dd8532235")
+	)
+	(no_connect
+		(at 95.25 44.45)
+		(uuid "410a83cb-0f81-475d-83cd-dc5e55985799")
 	)
 	(sheet_instances
 		(path "/"
