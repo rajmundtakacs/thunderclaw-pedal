@@ -776,6 +776,7 @@
 					(thickness 0.1)
 					(bold yes)
 				)
+				(justify mirror)
 			)
 		)
 		(property "Value" "1k"
@@ -1368,12 +1369,12 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 7.62mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D3"
-			(at 3.62 2 90)
+			(at 3.62 2.35 90)
 			(layer "F.SilkS")
 			(uuid "fd8520bf-09b8-4f40-ad70-5a9129044406")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -1613,12 +1614,12 @@
 			(uuid "cfd30aa7-2295-4126-8be4-c40985670f66")
 		)
 		(fp_text user "K"
-			(at 0 -2.1 90)
+			(at -1.73 0 0)
 			(layer "F.SilkS")
 			(uuid "2de5da65-7720-44b5-9bd0-00a082507265")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -2372,13 +2373,13 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "SparkFun capacitor")
 		(property "Reference" "C2"
-			(at 0 -1.85 0)
+			(at -0.075 1.8 0)
 			(layer "F.SilkS")
 			(uuid "b2627870-c691-418c-a24e-c793049db8ce")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.1)
+					(size 0.85 0.85)
+					(thickness 0.15)
 					(bold yes)
 				)
 			)
@@ -2770,12 +2771,12 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 7.62mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "Z1"
-			(at 3.81 -1.92 0)
+			(at 3.85 -2.65 0)
 			(layer "F.SilkS")
 			(uuid "f1b02c7a-5222-41ca-9508-898a0170c5aa")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -2994,12 +2995,12 @@
 			(uuid "526f1532-59a4-455b-a788-e53fb598cc9f")
 		)
 		(fp_text user "K"
-			(at 0 -2.1 0)
+			(at 1.65 -2.35 0)
 			(layer "F.SilkS")
 			(uuid "81cf9b52-8765-4782-afb6-f6188cf7ebfb")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -4696,13 +4697,13 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "SparkFun resistor")
 		(property "Reference" "R3"
-			(at 0 2 0)
+			(at 2.5 1.75 0)
 			(layer "F.SilkS")
 			(uuid "edce7b7d-24f1-4705-a77c-5710c72dd3a0")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.1)
+					(size 0.85 0.85)
+					(thickness 0.15)
 					(bold yes)
 				)
 			)
@@ -5345,12 +5346,12 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 7.62mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D2"
-			(at 4 2 90)
+			(at 5.1 2.75 90)
 			(layer "F.SilkS")
 			(uuid "cac16f4e-3bb5-4c9a-9034-1fd09a2123dd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -5590,12 +5591,12 @@
 			(uuid "5ce780f9-d023-4b53-a846-f52dce0e182e")
 		)
 		(fp_text user "K"
-			(at 0 -2.1 270)
+			(at -1.85 -0.2 0)
 			(layer "F.SilkS")
 			(uuid "e01ac1a3-12c4-44fb-9ec8-4e4d4f153bf3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -6059,12 +6060,12 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 7.62mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D1"
-			(at 3.81 -1.92 90)
+			(at 3.8 2.35 90)
 			(layer "F.SilkS")
 			(uuid "86bfc091-80bd-4218-9c26-032e88e9d998")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -6283,12 +6284,12 @@
 			(uuid "3d2fb707-724b-4fbf-996d-7195e7f89c6a")
 		)
 		(fp_text user "K"
-			(at 0 -2.1 270)
+			(at -0.65 1.85 0)
 			(layer "F.SilkS")
 			(uuid "7941c65a-0a77-4124-9a8c-b9481c570d33")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.85 0.85)
 					(thickness 0.15)
 				)
 			)
@@ -8392,13 +8393,13 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "SparkFun resistor")
 		(property "Reference" "R12"
-			(at -0.0375 1.5 0)
+			(at -3.4 0.5875 0)
 			(layer "F.SilkS")
 			(uuid "d304ca87-50c1-4a05-aea8-53b768090876")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.1)
+					(size 0.85 0.85)
+					(thickness 0.15)
 					(bold yes)
 				)
 			)
@@ -11044,13 +11045,13 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "SparkFun capacitor")
 		(property "Reference" "C5"
-			(at 0 1.5 90)
+			(at -0.125 -1.6 90)
 			(layer "F.SilkS")
 			(uuid "ef89b5fa-8c98-468e-8f67-e6ddebb2c070")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.1)
+					(size 0.85 0.85)
+					(thickness 0.15)
 					(bold yes)
 				)
 			)
