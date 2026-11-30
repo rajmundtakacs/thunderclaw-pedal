@@ -1,0 +1,433 @@
+[
+    {
+        "sheet_name": "Main Sheet",
+        "sheet_path": "/home/beelink/Documents/KiCad/Thunderclaw-OD/Thunderclaw/Thunderclaw.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR01",
+                "x_position": 31.75,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "D3",
+                "x_position": 106.68,
+                "y_position": 92.71,
+                "rotation": 90
+            },
+            {
+                "reference": "C3",
+                "x_position": 82.55,
+                "y_position": 109.22,
+                "rotation": 270
+            },
+            {
+                "reference": "J2",
+                "x_position": 26.67,
+                "y_position": 41.91,
+                "rotation": 0
+            },
+            {
+                "reference": "J1",
+                "x_position": 25.4,
+                "y_position": 55.88,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR09",
+                "x_position": 50.8,
+                "y_position": 92.71,
+                "rotation": 0
+            },
+            {
+                "reference": "C9",
+                "x_position": 255.27,
+                "y_position": 63.5,
+                "rotation": 90
+            },
+            {
+                "reference": "R12",
+                "x_position": 215.9,
+                "y_position": 77.47,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR016",
+                "x_position": 228.6,
+                "y_position": 87.63,
+                "rotation": 0
+            },
+            {
+                "reference": "C2",
+                "x_position": 63.5,
+                "y_position": 102.87,
+                "rotation": 180
+            },
+            {
+                "reference": "R5",
+                "x_position": 134.62,
+                "y_position": 86.36,
+                "rotation": 90
+            },
+            {
+                "reference": "Z1",
+                "x_position": 48.26,
+                "y_position": 45.72,
+                "rotation": 270
+            },
+            {
+                "reference": "U1",
+                "x_position": 80.01,
+                "y_position": 86.36,
+                "rotation": 0
+            },
+            {
+                "reference": "C5",
+                "x_position": 139.7,
+                "y_position": 93.98,
+                "rotation": 180
+            },
+            {
+                "reference": "SW1",
+                "x_position": 80.01,
+                "y_position": 167.64,
+                "rotation": 0
+            },
+            {
+                "reference": "R7",
+                "x_position": 156.21,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "C17",
+                "x_position": 64.77,
+                "y_position": 45.72,
+                "rotation": 0
+            },
+            {
+                "reference": "R13",
+                "x_position": 243.84,
+                "y_position": 85.09,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR06",
+                "x_position": 137.16,
+                "y_position": 39.37,
+                "rotation": 0
+            },
+            {
+                "reference": "C1",
+                "x_position": 44.45,
+                "y_position": 83.82,
+                "rotation": 270
+            },
+            {
+                "reference": "C8",
+                "x_position": 243.84,
+                "y_position": 74.93,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR012",
+                "x_position": 106.68,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR011",
+                "x_position": 96.52,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "U1",
+                "x_position": 81.28,
+                "y_position": 86.36,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR02",
+                "x_position": 48.26,
+                "y_position": 49.53,
+                "rotation": 0
+            },
+            {
+                "reference": "U1",
+                "x_position": 148.59,
+                "y_position": 67.31,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR017",
+                "x_position": 220.98,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR07",
+                "x_position": 177.8,
+                "y_position": 39.37,
+                "rotation": 0
+            },
+            {
+                "reference": "R10",
+                "x_position": 193.04,
+                "y_position": 77.47,
+                "rotation": 90
+            },
+            {
+                "reference": "C4",
+                "x_position": 115.57,
+                "y_position": 92.71,
+                "rotation": 180
+            },
+            {
+                "reference": "R6",
+                "x_position": 147.32,
+                "y_position": 86.36,
+                "rotation": 90
+            },
+            {
+                "reference": "C16",
+                "x_position": 165.1,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "R11",
+                "x_position": 207.01,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR010",
+                "x_position": 63.5,
+                "y_position": 106.68,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR08",
+                "x_position": 38.1,
+                "y_position": 92.71,
+                "rotation": 0
+            },
+            {
+                "reference": "C6",
+                "x_position": 147.32,
+                "y_position": 77.47,
+                "rotation": 270
+            },
+            {
+                "reference": "BASS1",
+                "x_position": 185.42,
+                "y_position": 91.44,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR013",
+                "x_position": 115.57,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "U2",
+                "x_position": 195.58,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "C11",
+                "x_position": 137.16,
+                "y_position": 35.56,
+                "rotation": 0
+            },
+            {
+                "reference": "D1",
+                "x_position": 38.1,
+                "y_position": 41.91,
+                "rotation": 180
+            },
+            {
+                "reference": "R9",
+                "x_position": 176.53,
+                "y_position": 77.47,
+                "rotation": 90
+            },
+            {
+                "reference": "D2",
+                "x_position": 96.52,
+                "y_position": 92.71,
+                "rotation": 270
+            },
+            {
+                "reference": "R3",
+                "x_position": 63.5,
+                "y_position": 95.25,
+                "rotation": 0
+            },
+            {
+                "reference": "R15",
+                "x_position": 269.24,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "R14",
+                "x_position": 262.89,
+                "y_position": 63.5,
+                "rotation": 90
+            },
+            {
+                "reference": "C15",
+                "x_position": 165.1,
+                "y_position": 29.21,
+                "rotation": 0
+            },
+            {
+                "reference": "C10",
+                "x_position": 125.73,
+                "y_position": 41.91,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR014",
+                "x_position": 128.27,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR03",
+                "x_position": 64.77,
+                "y_position": 49.53,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR05",
+                "x_position": 105.41,
+                "y_position": 52.07,
+                "rotation": 0
+            },
+            {
+                "reference": "RPD1",
+                "x_position": 38.1,
+                "y_position": 88.9,
+                "rotation": 0
+            },
+            {
+                "reference": "TREBLE1",
+                "x_position": 139.7,
+                "y_position": 105.41,
+                "rotation": 0
+            },
+            {
+                "reference": "R4",
+                "x_position": 125.73,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "R8",
+                "x_position": 165.1,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "RLED1",
+                "x_position": 43.18,
+                "y_position": 49.53,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR015",
+                "x_position": 177.8,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "C7",
+                "x_position": 185.42,
+                "y_position": 106.68,
+                "rotation": 270
+            },
+            {
+                "reference": "U3",
+                "x_position": 105.41,
+                "y_position": 39.37,
+                "rotation": 0
+            },
+            {
+                "reference": "C13",
+                "x_position": 156.21,
+                "y_position": 29.21,
+                "rotation": 0
+            },
+            {
+                "reference": "R1",
+                "x_position": 50.8,
+                "y_position": 88.9,
+                "rotation": 0
+            },
+            {
+                "reference": "U2",
+                "x_position": 243.84,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR018",
+                "x_position": 269.24,
+                "y_position": 77.47,
+                "rotation": 0
+            },
+            {
+                "reference": "OUTPUT1",
+                "x_position": 228.6,
+                "y_position": 77.47,
+                "rotation": 180
+            },
+            {
+                "reference": "R2",
+                "x_position": 62.23,
+                "y_position": 83.82,
+                "rotation": 90
+            },
+            {
+                "reference": "C12",
+                "x_position": 80.01,
+                "y_position": 45.72,
+                "rotation": 0
+            },
+            {
+                "reference": "U2",
+                "x_position": 196.85,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR04",
+                "x_position": 80.01,
+                "y_position": 49.53,
+                "rotation": 0
+            },
+            {
+                "reference": "DISTORTION1",
+                "x_position": 82.55,
+                "y_position": 121.92,
+                "rotation": 270
+            },
+            {
+                "reference": "C14",
+                "x_position": 156.21,
+                "y_position": 40.64,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    }
+]

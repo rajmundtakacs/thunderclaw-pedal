@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "3PDT") (type "Legacy") (uri "${KICAD_USER}/library/kicad-library.lib") (options "") (descr ""))
+)
