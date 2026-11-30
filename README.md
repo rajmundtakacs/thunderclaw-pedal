@@ -2,6 +2,20 @@
 
 A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíthető és bemérhető próbadarab.
 
+## Próbadarab állapota
+
+**A nyers próbapanel rendelhető a [friss Gerber ZIP-ből](output/thunderclaw-prototipus-gerber.zip).** A panel körvonala 49 × 67 mm, a gyártási csomag 97 galvanizált furatot tartalmaz. A KiCad NYÁK-ellenőrzése nulla rövidzárat, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelzett.
+
+Az első beültetés, a Hammond 1590N1 dobozba illesztés és a működési próba még hátravan. A KiCad tíz mechanikai jelzést ad a két alsó potméter vetületében, és maradtak könyvtári és feliratozási figyelmeztetések. A doboz végleges furathelyeit a tényleges alkatrészekkel végzett próbaillesztés után érdemes kijelölni.
+
+## Az első próbadarab lépései
+
+1. **Rendeld meg a nyers NYÁK-ot.** Töltsd fel a ZIP-et a gyártóhoz. A beállítás 49 × 67 mm, 2 rétegű FR-4, 1,6 mm vastagság, oldalanként 35 µm (1 oz) réz. A próbához ólommentes HASL felület választható, gyári beültetés nélkül. A gyártói előnézetben ellenőrizd a panel körvonalát, a furatképet és a két oldalt. [Gerber ZIP](output/thunderclaw-prototipus-gerber.zip)
+2. **Próbáld össze a panelt és a dobozt fúrás előtt.** Nyomtasd a sablont 100%-os méretben, és mérd vissza az 50 mm-es jelet. A tényleges potikkal, jackekkel, tápaljzattal, kapcsolóval és LED-lencsével ellenőrizd a panel helyét, a forrasztófülek körüli helyet és hogy a fedél becsukható-e. [1:1 furatsablon](output/pdf/thunderclaw-1590n1-furatsablon.pdf)
+3. **Ültesd be az alkatrészeket.** R3 értéke 470 Ω, a C7 1 µF-os 1206-os SMD alkatrész. Az elkók polaritását ellenőrizd a KiCadben. A C10 és C12 fekve kerül a potioldalra. A végleges beszerelés előtt ellenőrizd a helyet és a szigetelést az elkók és az U3 forrasztásai között, valamint a Volume és Distortion potik fémteste alatt. [Alkatrészlista](output/thunderclaw-prototipus-bom.csv) · [Érintett forrasztási pontok](#hammond-1590n1-doboz)
+4. **Kösd be a doboz alkatrészeit.** A 3PDT, a jackek, a LED és a középnegatív 9 V-os tápaljzat bekötéséhez kövesd a rajzot. Táp nélkül ellenőrizd a polaritást és hogy a +9 V és a GND között nincs tartós rövidzár. [Bekötési és próbalap](output/pdf/thunderclaw-bekotes-es-proba.pdf)
+5. **Mérd be és próbáld ki.** Az első bekapcsoláskor mérd meg a GND-hez képest a TP1 pozitív és a TP2 negatív tápfeszültségét. Utána ellenőrizd a bypass és az effekt hangját, a LED-et és mind a négy poti működését. Jegyezd fel a két mért feszültséget és az esetleges mechanikai vagy hangbeli problémákat a következő revízióhoz.
+
 ## Fájlok
 
 - A [KiCad-munkapéldány](kicad/Thunderclaw.kicad_pro) tartalmazza az aktuális kapcsolási rajzot és NYÁK-tervet.
@@ -14,9 +28,9 @@ A kapott könyvtártáblák egy külső `3PDT` könyvtárra hivatkoznak, amelyne
 
 A panel 3D-nézetéhez nyisd meg a [NYÁK-tervet](kicad/Thunderclaw.kicad_pcb), majd válaszd a **View → 3D Viewer** menüpontot. A Viewerben a **View → View Bottom** mutatja a potméterek felőli oldalt. Mind a négy Alpha poti a méretrajz alapján készült, egyszerűsített [3D-modellt](kicad/Library.3dshapes/Alpha_RV16AF-41-15R1.wrl) használja.
 
-## Állapot
+## A KiCad-terv részletei
 
-A munkapéldány Balázs `Thunderclaw_2026_11_30_15_49` változatának NYÁK-tervére épül. Ez javította a C10 és C12 bekötését, valamint a C11 melletti távolságot, és tömörebb vezetősáv-elrendezést hozott. A KiCad 10.0.8 NYÁK-ellenőrzése nulla rövidzárat, nulla bekötetlen kapcsolatot és nulla eltérést jelzett a kapcsolási rajzhoz képest.
+A munkapéldány Balázs `Thunderclaw_2026_11_30_15_49` változatának NYÁK-tervére épül. Ez javította a C10 és C12 bekötését, valamint a C11 melletti távolságot, és tömörebb vezetősáv-elrendezést hozott. A terv ellenőrzése KiCad 10.0.8-ban történt.
 
 Az első erősítőfokozat R3 ellenállása **470 Ω** a visszafejtett kapcsolás alapján. Az LT1054 `OSC` és `VREF` lába szándékosan szabadon marad. A kapcsolásellenőrzés nulla hibát és 35 könyvtári figyelmeztetést jelez. [Aion FX visszafejtett kapcsolási rajz](https://aionfx.com/app/files/schematics/mr-black-thunderclaw-trace-schematic.pdf)
 
