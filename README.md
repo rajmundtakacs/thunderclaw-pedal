@@ -8,6 +8,7 @@ A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíth
 - A [`source/`](source/) mappában van a kapott `Thunderclaw_2026_11_30` csomag eredeti példánya.
 - A [próbadarab alkatrészlistája](output/thunderclaw-prototipus-bom.csv) tartalmazza a mennyiségeket, a cikkszámokat és a méreteket.
 - A [próba-NYÁK gyártási csomagja](output/thunderclaw-prototipus-gerber.zip) tartalmazza a Gerber- és furatfájlokat.
+- A [bekötési és próbalap](output/pdf/thunderclaw-bekotes-es-proba.pdf) mutatja a 3PDT füleinek kiosztását és az első méréseket.
 
 A kapott könyvtártáblák egy külső `3PDT` könyvtárra hivatkoznak, amelynek fájljai hiányoznak a csomagból. A lábkapcsoló vezetékkel csatlakozik a panelhez.
 
@@ -25,7 +26,7 @@ A panel mind a négy potmétere **Alpha RV16AF-41-15R1-B50K**, 50 kΩ lineáris,
 
 ## Próba-NYÁK gyártása
 
-A gyártási csomag 49 × 67 mm-es, kétrétegű, 1,6 mm vastag FR-4 panelhez készült. A névleges rézvastagság oldalanként 35 µm. A ZIP-ben a két rézréteg, a két forrasztásgátló maszk, a két feliratréteg és a körvonal van, valamint a Gerber job és a 98 galvanizált furatot tartalmazó Excellon fájl.
+A gyártási csomag 49 × 67 mm-es, kétrétegű, 1,6 mm vastag FR-4 panelhez készült. A névleges rézvastagság oldalanként 35 µm. A ZIP-ben a két rézréteg, a két forrasztásgátló maszk, a két feliratréteg és a körvonal van, valamint a Gerber job és a 97 galvanizált furatot tartalmazó Excellon fájl.
 
 A négy potméter és a C7 felirata a próbapanelen olvasható helyre került. A csomag feliratrétegein a KiCad levágja a feliratot a forrasztásgátló maszk nyílásainál. A beültetéshez a KiCad jelöléseit és a BOM-ot kövesd. [KiCad Gerber export](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#plotting)
 
@@ -68,23 +69,23 @@ Az Aion FX Taranis BOM-ja érték- és alkatrészreferencia. Balázs a jelút el
 | Alkatrészek | Aion FX Taranis BOM | Thunderclaw KiCad |
 | --- | --- | --- |
 | Jelút ellenállásai és a legtöbb kis kondenzátor | Lábas ellenállások, fólia- és kerámiakondenzátorok | 1206 SMD |
-| C7 | 1 µF fólia | 1 µF radiális elkó, Ø5 mm, 2 mm lábosztás |
+| C7 | 1 µF fólia | 1 µF, 50 V, 1206 X7R, a C2-vel azonos típus |
 | C9 | 1 µF fólia | 10 µF radiális elkó, Ø5 mm, 2 mm lábosztás |
 | C10, C11 | Ø5 mm-es elkók | Ø6,3 mm-es footprint, 2,5 mm lábosztás |
 | LED-előtét | 10 kΩ (`LEDR`) | 4,7 kΩ (`RLED1`) |
 
-A `D1`, `D2`, `D3` és `Z1` diódák a BOM szerinti DO-41 footprintet kapták 7,62 mm-es lábosztással és 1,1 mm-es furatokkal. A `C7` és `C9` footprintje a kiválasztott elkókhoz igazodik. A módosítás után a KiCad nulla rövidzárat, réztávolsághibát, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelez.
+A `D1`, `D2`, `D3` és `Z1` diódák a BOM szerinti DO-41 footprintet kapták 7,62 mm-es lábosztással és 1,1 mm-es furatokkal. A felső `C7` 1206-os padja és a Bass poti szomszédos forrasztási padja között a terven legalább 1,1 mm hely van. A `C9` footprintje az 5 mm-es radiális elkóhoz igazodik. A KiCad nulla rövidzárat, réztávolsághibát, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelez.
 
 ## Kábelezés és próba
 
 | Panelpont | Bekötés |
 | --- | --- |
 | `J1` · LED+ | LED anód. A 4,7 kΩ-os előtét a panelen van. |
-| `J2` · +9V | A 9 V DC táp pozitív vezetéke. A visszavezetés a közös GND-re kerül. |
+| `J2` · +9V | A középnegatív 9 V DC aljzat külső érintkezője. A középérintkező a közös GND-re kerül. |
 | `J3` · SWITCH-GND | A lábkapcsoló LED-et kapcsoló érintkezőjének földpontja. |
 | `J4` · IN / `J5` · OUT | Az effekt bemenete és kimenete, a bypass kapcsolón keresztül a jackek jelérintkezőire. |
 | `J6` · IN-GND / `J7` · OUT-GND | A bemeneti és kimeneti jack testérintkezői. |
 
 Effekt állásban a 3PDT lábkapcsoló a jackeket a `J4` és `J5` pontokra kapcsolja, és a LED katódját a `J3`-ra köti. Bypass állásban közvetlenül összeköti a jackek jelérintkezőit, és bontja a LED földágát.
 
-A próbadarab külső 9 V DC tápról működik. A bemeneti 112BX Tip érintkezője viszi a jelet, a Sleeve a közös GND-re megy, a Ring szabadon marad. Az első bekapcsoláskor a közös GND-hez képest ellenőrizd a `TP1`-en a pozitív, a `TP2`-n a negatív tápfeszültséget.
+A próbadarab külső, stabilizált, középnegatív 9 V DC tápról működik. A bemeneti 112BX Tip érintkezője viszi a jelet, a Sleeve a közös GND-re megy, a Ring szabadon marad. Az első bekapcsoláskor a közös GND-hez képest ellenőrizd a `TP1`-en a pozitív, a `TP2`-n a negatív tápfeszültséget.

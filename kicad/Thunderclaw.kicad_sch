@@ -9246,7 +9246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:CP_Radial_D5.0mm_P2.00mm_Pad1.2mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 181.61 107.6452 0)
 			(hide yes)
 			(show_name no)

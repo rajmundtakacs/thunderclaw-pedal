@@ -8,11 +8,10 @@ NYÁK,R15,1,db,100 kΩ,"1206 SMD, ±1%, 0,25 W",Yageo,RC1206FR-07100KL,,,https:/
 NYÁK,RPD1,1,db,"2,2 MΩ","1206 SMD, ±1%, 0,25 W",Yageo,RC1206FR-072M2L,,,https://yageogroup.com/component-documentation/download/specsheet/RC1206FR-072M2L
 NYÁK,RLED1,1,db,"4,7 kΩ","DIN0207 axiális, 7,62 mm, ±1%",Yageo,MFR-25FBF52-4K7,Mouser 603-MFR-25FBF52-4K7,LED előtét,
 NYÁK,C1 C4 C13 C14 C15 C16 C17,7,db,100 nF,"1206 MLCC, 50 V, X7R ±10%",KEMET,C1206C104K5RACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C104K5RACTU
-NYÁK,C2,1,db,1 µF,"1206 MLCC, 50 V, X7R ±10%",KEMET,C1206C105K5RACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C105K5RACTU
+NYÁK,C2 C7,2,db,1 µF,"1206 MLCC, 50 V, X7R ±10%",KEMET,C1206C105K5RACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C105K5RACTU
 NYÁK,C3,1,db,47 pF,"1206 MLCC, 50 V, C0G ±5%",KEMET,C1206C470J5GACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C470J5GACTU
 NYÁK,C5,1,db,10 nF,"1206 MLCC, 50 V, C0G ±5%",KEMET,C1206C103J5GACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C103J5GACTU
 NYÁK,C6 C8,2,db,1 nF,"1206 MLCC, 50 V, C0G ±5%",KEMET,C1206C102J5GACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C102J5GACTU
-NYÁK,C7,1,db,1 µF 50 V,"Radiális elkó, Ø5 × 11 mm, P2,0 mm",Würth Elektronik,860160672002,,,https://www.we-online.com/components/products/datasheet/860160672002.pdf
 NYÁK,C9,1,db,10 µF 25 V,"Radiális elkó, Ø5 × 5 mm, P2,0 mm",Panasonic,ECE-A1EKS100,,Kimeneti csatoló. Az eredeti visszafejtett kapcsolás szerint 10 µF.,https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/ECEA1EKS100
 NYÁK,C10,1,db,10 µF 50 V,"Radiális elkó, Ø6,3 × 11 mm, P2,5 mm",Würth Elektronik,860130673001,,Az LT1054 töltésszivattyú kondenzátora.,https://www.we-online.com/components/products/datasheet/860130673001.pdf
 NYÁK,C11,1,db,47 µF 50 V,"Radiális elkó, Ø6,3 × 11,2 mm, P2,5 mm",Panasonic,EEU-FR1H470,,"Pozitív láb GND, negatív láb −VA.",https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1H470
