@@ -5275,7 +5275,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N4742A"
+		(property "Value" "1SMA4742"
 			(at 50.8 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5286,7 +5286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 43.815 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5297,7 +5297,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85816/1n4728a.pdf"
+		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/1SMA4737%20SERIES_P2102.pdf"
 			(at 48.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7560,7 +7560,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+		(property "Footprint" "Library:CP_Radial_Horizontal_D6.3mm_L11.2mm_P2.50mm"
 			(at 138.1252 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -7629,7 +7629,7 @@
 				)
 			)
 		)
-		(property "Value" "1N5817"
+		(property "Value" "SS12"
 			(at 38.4175 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7639,7 +7639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 38.1 37.465 0)
 			(hide yes)
 			(show_name no)
@@ -7650,7 +7650,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
+		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/SS12%20SERIES_R2305.pdf"
 			(at 38.1 41.91 0)
 			(hide yes)
 			(show_name no)

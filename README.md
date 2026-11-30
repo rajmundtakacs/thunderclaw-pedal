@@ -4,15 +4,15 @@ A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíth
 
 ## Próbadarab állapota
 
-**A nyers próbapanel rendelhető a [friss Gerber ZIP-ből](output/thunderclaw-prototipus-gerber.zip).** A panel körvonala 49 × 67 mm, a gyártási csomag 95 galvanizált furatot tartalmaz. A KiCad NYÁK-ellenőrzése nulla rövidzárat, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelzett.
+**A nyers próbapanel rendelhető a [friss Gerber ZIP-ből](output/thunderclaw-prototipus-gerber.zip).** A panel körvonala 49 × 67 mm, a gyártási csomag 91 galvanizált furatot tartalmaz. A KiCad NYÁK-ellenőrzése nulla rövidzárat, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelzett.
 
-Az első beültetés, a Hammond 1590N1 dobozba illesztés és a működési próba még hátravan. A KiCad mindkét feliratréteg ellenőrzésekor nulla feliratozási hibát vagy figyelmeztetést jelzett. A könyvtári figyelmeztetések mellett négy mechanikai jelzés maradt a Volume potméter vetületében, a D1 és Z1 lábainál.
+Az első beültetés, a Hammond 1590N1 dobozba illesztés és a működési próba még hátravan. A KiCad ellenőrzésében 30 könyvtári figyelmeztetés maradt. A mechanikai és a feliratozási ellenőrzés mindkét oldalon jelzés nélkül futott le.
 
 ## Az első próbadarab lépései
 
 1. **Rendeld meg a nyers NYÁK-ot.** Töltsd fel a ZIP-et a gyártóhoz. A beállítás 49 × 67 mm, 2 rétegű FR-4, 1,6 mm vastagság, oldalanként 35 µm (1 oz) réz. A próbához ólommentes HASL felület választható, gyári beültetés nélkül. A gyártói előnézetben ellenőrizd a panel körvonalát, a furatképet és a két oldalt. [Gerber ZIP](output/thunderclaw-prototipus-gerber.zip)
 2. **Próbáld össze a panelt és a dobozt fúrás előtt.** Nyomtasd a sablont 100%-os méretben, és mérd vissza az 50 mm-es jelet. A tényleges potikkal, jackekkel, tápaljzattal, kapcsolóval és LED-lencsével ellenőrizd a panel helyét, a forrasztófülek körüli helyet és hogy a fedél becsukható-e. [1:1 furatsablon](output/pdf/thunderclaw-1590n1-furatsablon.pdf)
-3. **Ültesd be az alkatrészeket.** R3 értéke 470 Ω, C7 értéke 1 µF, RLED1 értéke 4,7 kΩ. A C7 és az RLED1 egyaránt 1206-os SMD. A D1 és Z1 diódát a Volume poti előtt forraszd be. A C10 és C12 fekve kerül a potioldalra. Ellenőrizd az elkók polaritását, valamint a helyet és a szigetelést az U3 forrasztásai és a Volume poti fémteste körül. [Alkatrészlista](output/thunderclaw-prototipus-bom.csv) · [Érintett forrasztási pontok](#hammond-1590n1-doboz)
+3. **Ültesd be az alkatrészeket.** R3 értéke 470 Ω, C7 értéke 1 µF, RLED1 értéke 4,7 kΩ. A C7 és az RLED1 1206-os SMD, a D1 és Z1 SMA. A C10 és C12 a potioldalon, a C11 az alkatrészoldalon fekszik. Ellenőrizd az elkók polaritását és a C10/C12 alatt a helyet és a szigetelést az U3 forrasztásainál. [Alkatrészlista](output/thunderclaw-prototipus-bom.csv) · [Doboz és magasság](#hammond-1590n1-doboz)
 4. **Kösd be a doboz alkatrészeit.** A 3PDT, a jackek, a LED és a középnegatív 9 V-os tápaljzat bekötéséhez kövesd a rajzot. Táp nélkül ellenőrizd a polaritást és hogy a +9 V és a GND között nincs tartós rövidzár. [Bekötési és próbalap](output/pdf/thunderclaw-bekotes-es-proba.pdf)
 5. **Mérd be és próbáld ki.** Az első bekapcsoláskor mérd meg a GND-hez képest a TP1 pozitív és a TP2 negatív tápfeszültségét. Utána ellenőrizd a bypass és az effekt hangját, a LED-et és mind a négy poti működését. Jegyezd fel a két mért feszültséget és az esetleges mechanikai vagy hangbeli problémákat a következő revízióhoz.
 
@@ -44,11 +44,11 @@ A panel elrendezése megfelelő az első próbadarabhoz. A vezetékpadok a perem
 
 ## Próba-NYÁK gyártása
 
-A gyártási csomag 49 × 67 mm-es, kétrétegű, 1,6 mm vastag FR-4 panelhez készült. A névleges rézvastagság oldalanként 35 µm. A ZIP-ben a két rézréteg, a két forrasztásgátló maszk, a két feliratréteg és a körvonal van, valamint a Gerber job és a 95 galvanizált furatot tartalmazó Excellon fájl.
+A gyártási csomag 49 × 67 mm-es, kétrétegű, 1,6 mm vastag FR-4 panelhez készült. A névleges rézvastagság oldalanként 35 µm. A ZIP-ben a két rézréteg, a két forrasztásgátló maszk, a két feliratréteg és a körvonal van, valamint a Gerber job és a 91 galvanizált furatot tartalmazó Excellon fájl.
 
-A `D1`, `D2`, `D3` és `Z1` diódák csíkos végét a panelen a `K` betű jelöli. A két vágódióda ellentétes irányban áll. A `D2` csíkos vége az `U2`, a `D3` csíkos vége az `R3` felé néz. [KiCad Gerber export](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#plotting)
+A `D1` és `Z1` csíkos végét az SMA-footprint katódjelölése mutatja. A két vágódióda csíkos végét `K` betű jelöli. A `D2` csíkos vége az `U2`, a `D3` csíkos vége az `R3` felé néz. [KiCad Gerber export](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#plotting)
 
-Az első oldali GND rézkitöltés 0,30 mm-es minimális szélességgel készült. Újratöltés után a KiCad nulla szűk rézkapcsolatot, nulla bekötetlen kapcsolatot és nulla kapcsolás–NYÁK eltérést jelzett. A vezetékpadok áthelyezése és az SMD előtét miatt a réz- és furatfájlok is frissültek.
+Mindkét oldali GND rézkitöltés 0,30 mm-es minimális szélességgel készült. Újratöltés után a KiCad nulla szűk rézkapcsolatot, nulla bekötetlen kapcsolatot és nulla kapcsolás–NYÁK eltérést jelzett. Az SMA diódák és a fekvő C11 miatt a réz- és furatfájlok is frissültek.
 
 ## Hammond 1590N1 doboz
 
@@ -77,7 +77,11 @@ A kivágások a gyártói méretekből, a furatközéppontok a próbadarab elren
 
 A potioldali `C10` és `C12` elkók fekve kerülnek be. A KiCad 3D-nézetében mindkét 6,3 mm átmérőjű test a Bass és Treble potik felé fekszik. A modell 1,2 mm távolságot feltételez a testek és a NYÁK között. A névleges 10,7 mm-es előlap–NYÁK távolságból így 3,2 mm marad a kondenzátorok felett. Próbaillesztéskor ellenőrizd ezt a helyet, valamint az elkók és az alattuk lévő `U3` forrasztásai közötti távolságot és szigetelést. [Alpha méretrajz](https://www.taiwanalpha.com/downloads?id=95&target=products), [Panasonic C10](https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEAGA1H100), [Jamicon C12](https://jamicon.teapo.com/upload/Capacitor/Series/SH%26S7.pdf)
 
-A `J1` (LED+), `J2` (+9 V) és `J3` (SWITCH-GND) pad a panel alsó szélén van. A `J4` (IN) és a `J6` (IN-GND) a bemeneti oldal szélén, a Distortion poti felett kapott helyet. A KiCad a Volume (`OUTPUT1`) alatt még a `D1.1`, `D1.2`, `Z1.1` és `Z1.2` forrasztási pontot jelöli. A próbaszereléskor ellenőrizd a forrasztások és a fém potitest közötti távolságot, a szigetelés helyével együtt.
+A `C11` az alkatrészoldalon fekszik az `U3` fölött. A 6,3 × 11,2 mm-es test a modellezett 1,2 mm szerelési hézaggal 7,5 mm-re áll ki a NYÁK síkjától. A pozitív láb a GND-re, a negatív a −VA-ra kerül. [Panasonic C11](https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1H470)
+
+A Hammond belső magassága névleg 35,3 mm. Az előlap belső síkjától a potioldali NYÁK-felületig a modell 10,7 mm-rel számol. Az 1,6 mm-es NYÁK után így 23,0 mm marad az alkatrészoldaltól a fedélig. A fekvő C11 fölött ebből 15,5 mm marad. A foglalatos IC-kre 10 mm szerelési magassággal számolva a teljes panel az előlap belső síkjától mérve 22,3 mm, így névleg 13,0 mm marad a fedélig. A valódi alkatrészekkel ellenőrizd a foglalatok magasságát, a vezetékíveket és a fedél zárását. [Hammond méretrajz](https://www.hammfg.com/pdf/1590N1.pdf) · [Alpha méretrajz](https://www.taiwanalpha.com/downloads?id=95&target=products) · [TI RC4558](https://www.ti.com/lit/ds/symlink/rc4558.pdf) · [Mill-Max foglalat](https://static6.arrow.com/aropdfconversion/765acc0cf75e6b8680a9f10efdc08ffb22479b45/110-47-308-41-001000.pdf)
+
+A `J1` (LED+), `J2` (+9 V) és `J3` (SWITCH-GND) pad a panel alsó szélén van. A `J4` (IN) és a `J6` (IN-GND) a bemeneti oldal szélén, a Distortion poti felett kapott helyet. Az IN-GND felirat mindkét oldalon 90°-kal elfordítva áll a pad mellett.
 
 ## Alkatrészlista
 
@@ -91,7 +95,7 @@ Az Aion FX Taranis BOM-ja érték- és alkatrészreferencia. Balázs a jelút el
 | C10, C11 | Ø5 mm-es elkók | Ø6,3 mm-es footprint, 2,5 mm lábosztás |
 | LED-előtét | 10 kΩ (`LEDR`) | 4,7 kΩ, 1206 SMD (`RLED1`) |
 
-A `D1`, `D2`, `D3` és `Z1` diódák a BOM szerinti DO-41 footprintet kapták 7,62 mm-es lábosztással és 1,1 mm-es furatokkal. A felső `C7` 1206-os padja és a Bass poti szomszédos forrasztási padja között a terven legalább 1,1 mm hely van. A `C9` footprintje az 5 mm-es radiális elkóhoz igazodik. A KiCad nulla rövidzárat, réztávolsághibát, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelez.
+A `D1` típusa `SS12` Schottky (20 V, 1 A), a `Z1` típusa `1SMA4742` Zener (12 V). Mindkettő SMA SMD. A `D2` és `D3` DO-41 lábas dióda 7,62 mm-es lábosztással és 1,1 mm-es furatokkal. A felső `C7` 1206-os padja és a Bass poti szomszédos forrasztási padja között a terven legalább 1,1 mm hely van. A `C9` footprintje az 5 mm-es radiális elkóhoz igazodik. [SS12 adatlap](https://services.taiwansemi.com/storage/resources/datasheet/SS12%20SERIES_R2305.pdf) · [1SMA4742 adatlap](https://services.taiwansemi.com/storage/resources/datasheet/1SMA4737%20SERIES_P2102.pdf)
 
 ## Kábelezés és próba
 

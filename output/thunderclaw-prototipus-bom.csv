@@ -14,11 +14,11 @@ NYÁK,C5,1,db,10 nF,"1206 MLCC, 50 V, C0G ±5%",KEMET,C1206C103J5GACTU,,,https:/
 NYÁK,C6 C8,2,db,1 nF,"1206 MLCC, 50 V, C0G ±5%",KEMET,C1206C102J5GACTU,,,https://search.kemet.com/component-documentation/download/specsheet/C1206C102J5GACTU
 NYÁK,C9,1,db,10 µF 25 V,"Radiális elkó, Ø5 × 5 mm, P2,0 mm",Panasonic,ECE-A1EKS100,,Kimeneti csatoló. Az eredeti visszafejtett kapcsolás szerint 10 µF.,https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/ECEA1EKS100
 NYÁK,C10,1,db,10 µF 50 V,"Radiális elkó, Ø6,3 × 7 mm, P2,5 mm",Panasonic,EEA-GA1H100,,Az LT1054 töltésszivattyú kondenzátora. A potioldalra kerül.,https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEAGA1H100
-NYÁK,C11,1,db,47 µF 50 V,"Radiális elkó, Ø6,3 × 11,2 mm, P2,5 mm",Panasonic,EEU-FR1H470,,"Pozitív láb GND, negatív láb −VA.",https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1H470
+NYÁK,C11,1,db,47 µF 50 V,"Radiális elkó fekvő szereléssel, Ø6,3 × 11,2 mm, P2,5 mm",Panasonic,EEU-FR1H470,,"Az alkatrészoldalon fekszik. Pozitív láb GND, negatív láb −VA.",https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1H470
 NYÁK,C12,1,db,100 µF 25 V,"Radiális elkó, Ø6,3 × 7 mm, P2,5 mm",Jamicon,JSH107M025S1AME07L,Ropla JAM0293,Az előlap felőli +VA szűrőkondenzátor.,https://jamicon.teapo.com/upload/Capacitor/Series/SH%26S7.pdf
-NYÁK,D1,1,db,1N5817,"DO-41, 7,62 mm",Taiwan Semiconductor,1N5817H,Mouser 821-1N5817H,,https://services.taiwansemi.com/storage/resources/datasheet/1N5817%20SERIES_H2104.pdf
+NYÁK,D1,1,db,"SS12 Schottky, 20 V, 1 A",SMA SMD (DO-214AC),Taiwan Semiconductor,SS12,,Soros polaritásvédelem. Katód a +VA felé.,https://services.taiwansemi.com/storage/resources/datasheet/SS12%20SERIES_R2305.pdf
 NYÁK,D2 D3,2,db,1N4001,"DO-41, 7,62 mm",MCC,1N4001-TP,Mouser 833-1N4001-TP,A vágódiódák ellentétes irányban állnak.,https://www.mouser.com/datasheet/2/258/1N4001-1N4007%28DO-41%29-349533.pdf
-NYÁK,Z1,1,db,"1N4742A, 12 V","DO-41, 7,62 mm",onsemi,1N4742A,Mouser 512-1N4742A,,https://www.onsemi.com/pdf/datasheet/1n4728a-d.pdf
+NYÁK,Z1,1,db,"1SMA4742 Zener, 12 V, ±5%",SMA SMD (DO-214AC),Taiwan Semiconductor,1SMA4742 R3G,,Katód a +VA felé.,https://services.taiwansemi.com/storage/resources/datasheet/1SMA4737%20SERIES_P2102.pdf
 NYÁK,U1 U2,2,db,RC4558P,"PDIP-8, 7,62 mm",Texas Instruments,RC4558P,Mouser 595-RC4558P,,https://www.ti.com/product/RC4558/part-details/RC4558P
 NYÁK,U3,1,db,LT1054CP vagy LT1054IP,"PDIP-8, 7,62 mm",Texas Instruments,LT1054CP,,A BOM-ban szereplő LT1054IPE4 is használható.,https://www.ti.com/lit/ds/symlink/lt1054.pdf
 NYÁK,BASS1 TREBLE1 OUTPUT1 DISTORTION1,4,db,50 kΩ lineáris,"Jobbszögű THT, 16 mm, 5 mm lábosztás",Alpha,RV16AF-41-15R1-B50K,Conrad 1697975,,https://www.taiwanalpha.com/downloads?id=95&target=products
@@ -35,4 +35,4 @@ Doboz,LED lencse,1,db,Átlátszó pattintható lencse,"5 mm-es LED-hez, Ø6,35 m
 Doboz,LED távtartó,1,db,Távtartó a lencséhez,Az előlap belső oldalára,VCC,SPC_125,,,https://vcc.co/wp-content/uploads/products/SPC_125/datasheet/SPC_125_Datasheet.pdf
 Doboz,Gombok,4,db,Potmétergomb,"Ø6,35 mm sima tengelyhez, rögzítőcsavaros",,,,A potméter pontos Conrad-változatának tengelymérete. A gomb külső átmérője legfeljebb kb. 25 mm lehet.,https://www.conrad.de/de/p/alpha-rv16af-41-15r1-b50k-rv16af41b50km-dreh-potentiometer-mono-0-2-w-50-k-1-st-1697975.html
 Doboz,Vezeték,1,m,Szigetelt sodrott huzal,"0,14 mm² körüli érkeresztmetszet",,,,Kb. 1 m összesen a belső kábelezéshez.,
-Doboz,Szigetelés,1,készlet,Zsugorcső és szigetelőlap,"LED és csatlakozók forrasztófüleihez, illetve az alsó potikhoz",,,,A próba során ellenőrizd a szigetelőlapnak is a helyét.,
+Doboz,Szigetelés,1,készlet,Zsugorcső és szigetelőlap,"LED és csatlakozók forrasztófüleihez, illetve a fekvő elkókhoz",,,,A próba során ellenőrizd a szigetelőlapnak is a helyét.,
