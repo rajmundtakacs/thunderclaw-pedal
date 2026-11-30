@@ -43,7 +43,7 @@ A tengelyek helye a NYÁK bal felső sarkától mérve, a potméterek felől né
 | Volume | 4,5 mm | 55,5 mm |
 | Distortion | 44,5 mm | 55,5 mm |
 
-Az [A4-es, 1:1-es furatsablon](output/pdf/thunderclaw-1590n1-furatsablon.pdf) a NYÁK-ot szélességben középre, a doboz felső szélétől 31 mm-re teszi. A kezelőfelületre kerül a négy poti, a 3PDT és a LED középjele. A két jack és a tápaljzat a felső rövid falra kerül. A sablont 100%-os méretben kell nyomtatni és az 50 mm-es jellel ellenőrizni.
+Az [A4-es, 1:1-es furatsablon](output/pdf/thunderclaw-1590n1-furatsablon.pdf) a NYÁK-ot szélességben középre, a doboz felső szélétől 31 mm-re teszi. A kezelőfelületre kerül a négy poti, a 3PDT és a LED lencséje. A két jack és a tápaljzat a felső rövid falra kerül. A sablont 100%-os méretben kell nyomtatni és az 50 mm-es jellel ellenőrizni.
 
 | Dobozra szerelt alkatrész | Típus | Furat vagy kivágás |
 | --- | --- | --- |
@@ -51,9 +51,11 @@ Az [A4-es, 1:1-es furatsablon](output/pdf/thunderclaw-1590n1-furatsablon.pdf) a 
 | 9 V DC | Kobiconn `163-4302A-E`, 2,1 mm-es csatlakozóhoz | 13,0 mm magas, 12,0 mm széles a két lapolásnál |
 | Bemeneti jack | Switchcraft `112BX` (Mouser `502-112BX`), TRS | Ø9,525 mm (3/8″) |
 | Kimeneti jack | Switchcraft `111X` (Mouser `502-111X`), TS | Ø9,525 mm (3/8″) |
-| LED | VCC `4304H1`, piros, diffúz, 5 mm-es | Középjel, az átmérő a rögzítéstől függ |
+| LED | VCC `4304H1` piros LED, `CLB_300_CTP` lencse és `SPC_125` távtartó | Ø6,35 mm a lencséhez |
 
-A kivágások a gyártói méretekből, a furatközéppontok a próbadarab elrendezéséből származnak. Fúrás előtt ellenőrizni kell a csatlakozók forrasztófüleinek és a lábkapcsolónak a helyét a dobozban. [Alpha lábkapcsoló](https://www.taiwanalpha.com/downloads?id=243&target=products), [Kobiconn méretrajz](https://www.mouser.com/datasheet/2/253/Marushin_Electric_KC_301339-3225618.pdf), [Switchcraft 112BX](https://www.switchcraft.com/double-open-circuit-solder-lug-termination/112bx/), [Switchcraft 111X](https://www.switchcraft.com/open-circuit-solder-lug-termination/111x/), [VCC LED](https://vcc.co/wp-content/uploads/products/4304H1/datasheet/4304H-Datasheet-Rev3.pdf)
+A kivágások a gyártói méretekből, a furatközéppontok a próbadarab elrendezéséből származnak. A vékony Hammond előlaphoz a LED távtartója belülre kerül. Fúrás előtt ellenőrizni kell a csatlakozók forrasztófüleinek és a lábkapcsolónak a helyét a dobozban. [Alpha lábkapcsoló](https://www.taiwanalpha.com/downloads?id=243&target=products), [Kobiconn méretrajz](https://www.mouser.com/datasheet/2/253/Marushin_Electric_KC_301339-3225618.pdf), [Switchcraft 112BX](https://www.switchcraft.com/double-open-circuit-solder-lug-termination/112bx/), [Switchcraft 111X](https://www.switchcraft.com/open-circuit-solder-lug-termination/111x/), [VCC lencse és távtartó](https://vcc.co/wp-content/uploads/products/CLB_300_CTP/datasheet/CLB_300.pdf)
+
+A potioldali `C10` és `C12` 7 mm névleges magasságú alkatrészt kapott. Az Alpha méretrajzából vett 10,7 mm-es névleges előlap–NYÁK távolsággal ez 3,7 mm helyet ad az elkók felett. A tényleges távolság a potilábakon felvett NYÁK-helyzettől és a kondenzátorok beültetésétől függ. Próbaillesztéskor a szerelt elkó teteje és a fém előlap között ellenőrizd a helyet. [Alpha méretrajz](https://www.taiwanalpha.com/downloads?id=95&target=products), [Panasonic C10](https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEAGA1H100), [Jamicon C12](https://jamicon.teapo.com/upload/Capacitor/Series/SH%26S7.pdf)
 
 A KiCad tíz átmenő furatos pontot jelöl a két alsó poti vetületében. A próbaszereléskor ellenőrizd a forrasztás és a fém potitest közötti távolságot, a szigetelés helyével együtt.
 
