@@ -12036,6 +12036,17 @@
 			(uuid "4c9c15b0-295f-482e-8a21-fd3325a88c32")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Library.3dshapes/Alpha_RV16AF-41-15R1.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
 		(layer "B.Cu")
@@ -13726,6 +13737,17 @@
 			(uuid "f65b53bb-e4fa-4d19-a8db-4d196827a1d5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Library.3dshapes/Alpha_RV16AF-41-15R1.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Library:Potentiometer_Alpha_RV16AF-41"
 		(layer "B.Cu")
@@ -13878,6 +13900,17 @@
 			(uuid "12a7a19e-a8ed-4ef3-ae6e-6287d29ebaae")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Library.3dshapes/Alpha_RV16AF-41-15R1.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Library:Potentiometer_Alpha_RV16AF-41"
 		(layer "B.Cu")
@@ -14030,6 +14063,17 @@
 			(uuid "64b81fe6-a5aa-4d99-900a-cc7d727000f4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Library.3dshapes/Alpha_RV16AF-41-15R1.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
 		(layer "B.Cu")

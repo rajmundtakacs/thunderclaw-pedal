@@ -12,7 +12,7 @@ A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíth
 
 A kapott könyvtártáblák egy külső `3PDT` könyvtárra hivatkoznak, amelynek fájljai hiányoznak a csomagból. A lábkapcsoló vezetékkel csatlakozik a panelhez.
 
-A panel 3D-nézetéhez nyisd meg a [NYÁK-tervet](kicad/Thunderclaw.kicad_pcb), majd válaszd a **View → 3D Viewer** menüpontot. Az alkatrészekhez a KiCad az elérhető 3D-modelleket tölti be.
+A panel 3D-nézetéhez nyisd meg a [NYÁK-tervet](kicad/Thunderclaw.kicad_pcb), majd válaszd a **View → 3D Viewer** menüpontot. A Viewerben a **View → View Bottom** mutatja a potméterek felőli oldalt. Mind a négy Alpha poti a méretrajz alapján készült, egyszerűsített [3D-modellt](kicad/Library.3dshapes/Alpha_RV16AF-41-15R1.wrl) használja.
 
 ## Állapot
 
