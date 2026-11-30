@@ -4330,7 +4330,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4739,7 +4739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D4.0mm_P2.00mm"
+		(property "Footprint" "Library:CP_Radial_D5.0mm_P2.00mm_Pad1.2mm"
 			(at 259.08 62.5348 0)
 			(hide yes)
 			(show_name no)
@@ -5286,7 +5286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 43.815 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7639,7 +7639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 38.1 37.465 0)
 			(hide yes)
 			(show_name no)
@@ -7798,7 +7798,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-34_SOD68_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal"
 			(at 96.52 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9246,7 +9246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D4.0mm_P2.00mm"
+		(property "Footprint" "Library:CP_Radial_D5.0mm_P2.00mm_Pad1.2mm"
 			(at 181.61 107.6452 0)
 			(hide yes)
 			(show_name no)

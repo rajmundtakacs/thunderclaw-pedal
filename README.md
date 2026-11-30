@@ -6,6 +6,7 @@ A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíth
 
 - A [KiCad-munkapéldány](kicad/Thunderclaw.kicad_pro) tartalmazza az aktuális kapcsolási rajzot és NYÁK-tervet.
 - A [`source/`](source/) mappában van a kapott `Thunderclaw_2026_11_30` csomag eredeti példánya.
+- A [próbadarab alkatrészlistája](output/thunderclaw-prototipus-bom.csv) tartalmazza a mennyiségeket, a cikkszámokat és a méreteket.
 
 A kapott könyvtártáblák egy külső `3PDT` könyvtárra hivatkoznak, amelynek fájljai hiányoznak a csomagból. A lábkapcsoló vezetékkel csatlakozik a panelhez.
 
@@ -48,16 +49,17 @@ A kivágások a gyártói méretekből, a furatközéppontok a próbadarab elren
 
 ## Alkatrészlista
 
-Az Aion FX Taranis BOM-ja érték- és alkatrészreferencia. Balázs a jelút ellenállásait és a legtöbb kis kondenzátort 1206 SMD-re tervezte át. A rendelési cikkszámokat a KiCad footprintjei alapján kell kiválasztani. [Aion FX Taranis projekt](https://aionfx.com/project/taranis-dynamic-distortion/)
+Az Aion FX Taranis BOM-ja érték- és alkatrészreferencia. Balázs a jelút ellenállásait és a legtöbb kis kondenzátort 1206 SMD-re tervezte át. A próbadarab mennyiségei és cikkszámai a KiCad munkapéldányt követik. A C9 10 µF-os értéke megegyezik az eredeti visszafejtett kapcsolás kimeneti csatolókondenzátorának értékével. [Aion FX Taranis projekt](https://aionfx.com/project/taranis-dynamic-distortion/), [eredeti kapcsolás](https://aionfx.com/app/files/schematics/mr-black-thunderclaw-trace-schematic.pdf)
 
 | Alkatrészek | Aion FX Taranis BOM | Thunderclaw KiCad |
 | --- | --- | --- |
 | Jelút ellenállásai és a legtöbb kis kondenzátor | Lábas ellenállások, fólia- és kerámiakondenzátorok | 1206 SMD |
-| C7 | 1 µF fólia | 1 µF radiális elkó, Ø4 mm, 2 mm lábosztás |
-| C9 | 1 µF fólia | 10 µF radiális elkó, Ø4 mm, 2 mm lábosztás |
+| C7 | 1 µF fólia | 1 µF radiális elkó, Ø5 mm, 2 mm lábosztás |
+| C9 | 1 µF fólia | 10 µF radiális elkó, Ø5 mm, 2 mm lábosztás |
 | C10, C11 | Ø5 mm-es elkók | Ø6,3 mm-es footprint, 2,5 mm lábosztás |
-| D1, D2, D3, Z1 | DO-41 | DO-34 footprint, 7,62 mm lábosztás. A furatot és a tokozást rendelés előtt egyeztetni kell. |
 | LED-előtét | 10 kΩ (`LEDR`) | 4,7 kΩ (`RLED1`) |
+
+A `D1`, `D2`, `D3` és `Z1` diódák a BOM szerinti DO-41 footprintet kapták 7,62 mm-es lábosztással és 1,1 mm-es furatokkal. A `C7` és `C9` footprintje a kiválasztott elkókhoz igazodik. A módosítás után a KiCad nulla rövidzárat, réztávolsághibát, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelez. Az alsó potik tíz magassági ellenőrzése továbbra is a fizikai próbán dől el.
 
 ## Kábelezés és próba
 
