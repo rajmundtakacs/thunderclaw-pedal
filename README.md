@@ -7,12 +7,16 @@ A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíth
 - A [KiCad-munkapéldány](kicad/Thunderclaw.kicad_pro) tartalmazza az aktuális kapcsolási rajzot és NYÁK-tervet.
 - A [`source/`](source/) mappában van a kapott `Thunderclaw_2026_11_30` csomag eredeti példánya.
 
+A panel 3D-nézetéhez nyisd meg a [NYÁK-tervet](kicad/Thunderclaw.kicad_pcb), majd válaszd a **View → 3D Viewer** menüpontot. Az alkatrészekhez a KiCad az elérhető 3D-modelleket tölti be.
+
 ## Állapot
 
 A C10 és C12 beültetési rajza most illeszkedik a vezetősávokhoz. A C11 mellett korrigáltuk a kimeneti sáv távolságát. A KiCad 10.0.8 NYÁK-ellenőrzése ezek után nulla rövidzárat, nulla bekötetlen kapcsolatot és nulla eltérést jelzett a kapcsolási rajzhoz képest.
 
 A potméterek felől nézve felül balra a Bass, jobbra a Treble van. Alul balra a Volume (`OUTPUT1`), jobbra a Distortion került. A vezetősávokat az új kiosztáshoz igazítottuk.
 
-A panel próbadarabhoz készül. A négy `Alps RK163` potméter-footprint ideiglenes. A végleges potméter típusa vagy méretrajza alapján kell elkészíteni a helyes footprintet és ellenőrizni a panel illeszkedését a dobozba. A KiCad még jelez helyigénybeli ütközéseket és könyvtár-, illetve feliratozási figyelmeztetéseket.
+A kiválasztott potméter az **Alpha RV16AF-41-15R1-B50K**, 50 kΩ lineáris, Conrad-cikkszáma `1697975`. Az [Alpha-footprint](kicad/Library.pretty/Potentiometer_Alpha_RV16AF-41.kicad_mod) 5 mm-es lábosztással és három 1,2 mm-es furattal készült. A tengely vetülete a középső lábtól 16 mm-re van. [Gyártói méretrajz](https://www.taiwanalpha.com/downloads?id=95&target=products)
+
+A panelen jelenleg az ideiglenes Alps RK163 footprint látszik. Az Alpha beültetése előtt a tengelyek helyét össze kell vetni a doboz furataival, majd ellenőrizni kell a helyigényeket. A KiCad a próbaterven helyütközéseket, valamint könyvtár- és feliratozási figyelmeztetéseket jelez.
 
 Gyártás előtt ellenőrizni kell a tápáramkört és a kapcsolási rajz jelzéseit, véglegesíteni az alkatrészlistát, valamint dokumentálni a lábkapcsoló, a jackek, a LED és a tápcsatlakozó bekötését. A csomag könyvtártáblái külső `3PDT` fájlokra hivatkoznak, amelyek nem szerepelnek a csomagban.
