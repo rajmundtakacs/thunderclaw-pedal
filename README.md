@@ -7,6 +7,7 @@ A Thunderclaw torzítópedál reprodukciója KiCad 10-ben. A cél egy megépíth
 - A [KiCad-munkapéldány](kicad/Thunderclaw.kicad_pro) tartalmazza az aktuális kapcsolási rajzot és NYÁK-tervet.
 - A [`source/`](source/) mappában van a kapott `Thunderclaw_2026_11_30` csomag eredeti példánya.
 - A [próbadarab alkatrészlistája](output/thunderclaw-prototipus-bom.csv) tartalmazza a mennyiségeket, a cikkszámokat és a méreteket.
+- A [próba-NYÁK gyártási csomagja](output/thunderclaw-prototipus-gerber.zip) tartalmazza a Gerber- és furatfájlokat.
 
 A kapott könyvtártáblák egy külső `3PDT` könyvtárra hivatkoznak, amelynek fájljai hiányoznak a csomagból. A lábkapcsoló vezetékkel csatlakozik a panelhez.
 
@@ -21,6 +22,12 @@ Az első erősítőfokozat R3 ellenállása **470 Ω** a visszafejtett kapcsolá
 A potméterek felől nézve felül balra a Bass, jobbra a Treble van. Alul balra a Volume (`OUTPUT1`), jobbra a Distortion került. A vezetősávokat az új kiosztáshoz igazítottuk.
 
 A panel mind a négy potmétere **Alpha RV16AF-41-15R1-B50K**, 50 kΩ lineáris, Conrad-cikkszáma `1697975`. Az [Alpha-footprint](kicad/Library.pretty/Potentiometer_Alpha_RV16AF-41.kicad_mod) 5 mm-es lábosztással és három 1,2 mm-es furattal készült. A tengely vetülete a középső lábtól 16 mm-re van. [Gyártói méretrajz](https://www.taiwanalpha.com/downloads?id=95&target=products)
+
+## Próba-NYÁK gyártása
+
+A gyártási csomag 49 × 67 mm-es, kétrétegű, 1,6 mm vastag FR-4 panelhez készült. A névleges rézvastagság oldalanként 35 µm. A ZIP-ben a két rézréteg, a két forrasztásgátló maszk, a két feliratréteg és a körvonal van, valamint a Gerber job és a 98 galvanizált furatot tartalmazó Excellon fájl.
+
+A négy potméter és a C7 felirata a próbapanelen olvasható helyre került. A csomag feliratrétegein a KiCad levágja a feliratot a forrasztásgátló maszk nyílásainál. A beültetéshez a KiCad jelöléseit és a BOM-ot kövesd. [KiCad Gerber export](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#plotting)
 
 ## Hammond 1590N1 doboz
 
@@ -45,7 +52,14 @@ Az [A4-es, 1:1-es furatsablon](output/pdf/thunderclaw-1590n1-furatsablon.pdf) a 
 | Kimeneti jack | Switchcraft `111X` (Mouser `502-111X`), TS | Ø9,525 mm (3/8″) |
 | LED | VCC `4304H1`, piros, diffúz, 5 mm-es | Középjel, az átmérő a rögzítéstől függ |
 
-A kivágások a gyártói méretekből, a furatközéppontok a próbadarab elrendezéséből származnak. Fúrás előtt ellenőrizni kell a csatlakozók forrasztófüleinek és a lábkapcsolónak a helyét a dobozban. A KiCad tíz átmenő furatos pontot jelez az alsó két poti helyigényén belül. Ezeknél a potitest és a kiálló lábak közötti magasságot is ellenőrizni kell. [Alpha lábkapcsoló](https://www.taiwanalpha.com/downloads?id=243&target=products), [Kobiconn méretrajz](https://www.mouser.com/datasheet/2/253/Marushin_Electric_KC_301339-3225618.pdf), [Switchcraft 112BX](https://www.switchcraft.com/double-open-circuit-solder-lug-termination/112bx/), [Switchcraft 111X](https://www.switchcraft.com/open-circuit-solder-lug-termination/111x/), [VCC LED](https://vcc.co/wp-content/uploads/products/4304H1/datasheet/4304H-Datasheet-Rev3.pdf)
+A kivágások a gyártói méretekből, a furatközéppontok a próbadarab elrendezéséből származnak. Fúrás előtt ellenőrizni kell a csatlakozók forrasztófüleinek és a lábkapcsolónak a helyét a dobozban. [Alpha lábkapcsoló](https://www.taiwanalpha.com/downloads?id=243&target=products), [Kobiconn méretrajz](https://www.mouser.com/datasheet/2/253/Marushin_Electric_KC_301339-3225618.pdf), [Switchcraft 112BX](https://www.switchcraft.com/double-open-circuit-solder-lug-termination/112bx/), [Switchcraft 111X](https://www.switchcraft.com/open-circuit-solder-lug-termination/111x/), [VCC LED](https://vcc.co/wp-content/uploads/products/4304H1/datasheet/4304H-Datasheet-Rev3.pdf)
+
+A KiCad tíz átmenő furatos pontot jelöl a két alsó poti vetületében. A próbaszereléskor ellenőrizd a forrasztás és a fém potitest közötti távolságot, a szigetelés helyével együtt.
+
+| Potméter | Érintett forrasztási pontok |
+| --- | --- |
+| Volume (`OUTPUT1`) | `RLED1.1`, `RLED1.2`, `Z1.1`, `Z1.2`, `D1.1`, `D1.2`, `J1.1`, `J2.1` |
+| Distortion (`DISTORTION1`) | `J3.1`, `J6.1` |
 
 ## Alkatrészlista
 
@@ -59,7 +73,7 @@ Az Aion FX Taranis BOM-ja érték- és alkatrészreferencia. Balázs a jelút el
 | C10, C11 | Ø5 mm-es elkók | Ø6,3 mm-es footprint, 2,5 mm lábosztás |
 | LED-előtét | 10 kΩ (`LEDR`) | 4,7 kΩ (`RLED1`) |
 
-A `D1`, `D2`, `D3` és `Z1` diódák a BOM szerinti DO-41 footprintet kapták 7,62 mm-es lábosztással és 1,1 mm-es furatokkal. A `C7` és `C9` footprintje a kiválasztott elkókhoz igazodik. A módosítás után a KiCad nulla rövidzárat, réztávolsághibát, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelez. Az alsó potik tíz magassági ellenőrzése továbbra is a fizikai próbán dől el.
+A `D1`, `D2`, `D3` és `Z1` diódák a BOM szerinti DO-41 footprintet kapták 7,62 mm-es lábosztással és 1,1 mm-es furatokkal. A `C7` és `C9` footprintje a kiválasztott elkókhoz igazodik. A módosítás után a KiCad nulla rövidzárat, réztávolsághibát, bekötetlen kapcsolatot és kapcsolás–NYÁK eltérést jelez.
 
 ## Kábelezés és próba
 
