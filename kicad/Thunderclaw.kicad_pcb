@@ -13574,7 +13574,7 @@
 			(uuid "f524f281-5316-424c-bb9a-380e0d579f0e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+		(model "${KIPRJMOD}/Library.3dshapes/C10-elkofekvo-D6.3-L7-P2.5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15601,7 +15601,7 @@
 			(uuid "a6b7a324-11c2-449a-ab0c-20743d99476e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+		(model "${KIPRJMOD}/Library.3dshapes/C12-elkofekvo-D6.3-L7-P2.5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
